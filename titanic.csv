@@ -889,4 +889,4 @@ survived,pclass,sex,age,sibling_spouse,parents_children,fare,embarked,class,who,
 1,1,female,19,0,0,30,S,First,woman,FALSE,B,Southampton,yes,TRUE
 0,3,female,,1,2,23.45,S,Third,woman,FALSE,,Southampton,no,FALSE
 1,1,male,26,0,0,30,C,First,man,TRUE,C,Cherbourg,yes,TRUE
-0,3,male,32,0,0,7.75,Q,Third,man,TRUE,,Queenstown,no,TRUE
+0,3,male,32,0,0,7.751,Q,Third,man,TRUE,,Queenstown,no,TRUE
